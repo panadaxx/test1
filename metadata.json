@@ -1,0 +1,8 @@
+{
+  "name": "wechat2.0",
+  "description": "A faithful WeChat replica featuring AI chat partners, camera integration, and responsive design for mobile and desktop.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
